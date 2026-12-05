@@ -1,0 +1,5 @@
+azure-cognitiveservices-speech==1.53.1
+python-dotenv==1.2.4
+mkdir 01-tts\a-skrypt
+cd 01-tts\a-skrypt
+pip install -r requirements.txt
